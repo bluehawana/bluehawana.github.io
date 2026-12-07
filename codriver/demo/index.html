@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoDriver demo · Harvad Li</title>
+<meta name="description" content="Three AI agents on one truck record: a voice co-driver in the cab, a service-desk agent and a fleet-office agent. 3-minute demo.">
+<style>
+  :root { color-scheme: dark; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0d1117; color: #e6edf3;
+         font: 16px/1.5 -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+  main { max-width: 1100px; margin: 0 auto; padding: 32px 20px 48px; }
+  h1 { font-size: 1.6rem; margin: 0 0 4px; }
+  p { color: #9198a1; margin: 0 0 20px; }
+  video { display: block; width: 100%; aspect-ratio: 1600 / 1034; background: #000;
+          border: 1px solid #30363d; border-radius: 8px; }
+  .switch { margin: 16px 0 0; display: flex; flex-wrap: wrap; gap: 10px; }
+  .switch button, .switch a { font: inherit; color: #e6edf3; background: #161b22;
+          border: 1px solid #30363d; border-radius: 6px; padding: 8px 14px;
+          cursor: pointer; text-decoration: none; }
+  .switch button[aria-pressed="true"] { background: #1f6feb; border-color: #1f6feb; }
+  .switch a:hover, .switch button:hover { border-color: #4493f8; }
+</style>
+</head>
+<body>
+<main>
+  <h1>CoDriver: three AI agents on one truck record</h1>
+  <p>A voice co-driver in the cab, a service-desk agent and a fleet-office agent, all working on the same truck. Press play.</p>
+
+  <video id="player" controls playsinline preload="metadata"
+         poster="../media/demo-poster.jpg"
+         src="../media/co-driver-3min-cut.mp4"></video>
+
+  <div class="switch">
+    <button type="button" data-src="../media/co-driver-3min-cut.mp4" aria-pressed="true">3-minute cut</button>
+    <button type="button" data-src="../media/co-driver-three-agents-demo.mp4" aria-pressed="false">Full demo (10 min)</button>
+    <a href="../slides/">Slides</a>
+    <a href="https://github.com/bluehawana/CoDriver-LLM-TTS-Demo">How it's built (GitHub)</a>
+  </div>
+</main>
+<script>
+  const player = document.getElementById('player');
+  document.querySelectorAll('.switch button').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.switch button').forEach(b => b.setAttribute('aria-pressed', b === btn));
+      player.src = btn.dataset.src;
+      player.play().catch(() => {});
+    });
+  });
+</script>
+</body>
+</html>
