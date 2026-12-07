@@ -30,3 +30,6 @@ node_modules/
 # Local credential files
 .env.*
 !.env.example
+
+# Build output of scripts/build_site.sh (not committed)
+cf-deploy/
