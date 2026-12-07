@@ -30,3 +30,6 @@ http://bluehawana.com/* https://bluehawana.com/:splat 301!
 # Old resume pages: send visitors to the current one
 /pages/updated_resume.html /pages/resume.html 301
 /pages/resume-optimized.html /pages/resume.html 301
+
+# Old build copy: send to the current pages
+/cf-deploy/* /:splat 301
