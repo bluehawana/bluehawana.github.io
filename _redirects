@@ -27,3 +27,6 @@ http://bluehawana.com/* https://bluehawana.com/:splat 301!
 # 404 fallback - exclude dashboard pages
 /pages/*.html 200  
 /*.html /404.html 404
+# Old resume pages: send visitors to the current one
+/pages/updated_resume.html /pages/resume.html 301
+/pages/resume-optimized.html /pages/resume.html 301
