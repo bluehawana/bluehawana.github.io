@@ -226,6 +226,9 @@ section.soft .card { background: var(--bg); }
 .app p { color: var(--muted); }
 .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
 .shots img { border-radius: 14px; border: 1px solid var(--border); aspect-ratio: 9 / 19; object-fit: cover; }
+.app + .app { margin-top: 20px; }
+.shot-wide img { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--border); display: block; }
+.shot-wide .credit { margin-top: 8px; font-size: 12px; line-height: 1.5; }
 @media (max-width: 860px) { .app { grid-template-columns: 1fr; } }
 
 /* Timeline */
