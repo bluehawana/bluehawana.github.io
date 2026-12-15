@@ -195,7 +195,7 @@
           "title": "Thomas Wolf (@Thom_Wolf) on X",
           "subtitle": "x.com",
           "url": "https://x.com/thom_wolf/status/2092923071829049592?s=12&t=mk5m41Ua9Xufxc5A8Ia-eA",
-          "image_url": "https://media.licdn.com/dms/image/sync/v2/D5627AQEpekpo3-T-Bw/articleshare-shrink_480/B56aGARa73IsAM-/0/1793153414657?e=1797674400&v=beta&t=_TuY2EYXT8efPb7E9ccq-WPrq6hFjZ3QgFAgvTViB8U"
+          "image_url": "https://media.licdn.com/dms/image/sync/v2/D5627AQEpekpo3-T-Bw/articleshare-shrink_480/B56aGARa73IsAM-/0/1793153414657?e=1797915600&v=beta&t=Q0Tio4Z7-eI68eYiGrfZsuXUqS7bvl3vEFW2FrYttRM"
         }
       },
       "actor": {
@@ -507,39 +507,6 @@
           {
             "type": "PRAISE",
             "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "createdAt": "2026-07-10T20:00:15.938Z",
-      "activityId": "urn:li:activity:7481437154183659520",
-      "shareUrn": "urn:li:share:7481437153433042944",
-      "shareUrl": "https://www.linkedin.com/posts/hzl_alex-smith-ninjamaths-on-x-activity-7481437154183659520-1g_c?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABWNEOYBdb1mUVFywmMzK0UKcw_6cTpqScY",
-      "content": {
-        "article": {
-          "urn": "urn:li:article:7982492070767995898",
-          "title": "Alex Smith (@ninja_maths) on X",
-          "subtitle": "x.com",
-          "url": "https://x.com/ninja_maths/status/2074178148069949834?s=12&t=mk5m41Ua9Xufxc5A8Ia-eA",
-          "image_url": "https://media.licdn.com/dms/image/sync/v2/D4D27AQFpKheJRarCoA/articleshare-shrink_480/B4DZ9NnGBgJ8AU-/0/1783713523106?e=1797674400&v=beta&t=jzF7aenuJObzNQdscUSddDzw9SZH5Zs6B5Pm_VX50tg"
-        }
-      },
-      "actor": {
-        "actorId": "urn:li:member:164777712",
-        "actorUrn": "urn:li:fsd_profile:ACoAAAnSTvABXgay-z5smZQ1OOq0MblgiB2GRLI",
-        "name": "Harvad Li",
-        "description": "AI Platform · Full-Stack · Forward Deployed Engineer | AI agents at Volvo Group: Co-Driver voice agent, RAG support bot, AI code review | .NET · Python · Kubernetes · Azure · Android Automotive"
-      },
-      "commentary": "Exploring the potential of knowledge graph RAG is truly fascinating. Imagine if all domains of knowledge could be structured in such a wonderful way, not just in mathematics and STEM, but across all majors in universities. \n\nConsider the possibility of having all wikis and RAGs within each company interconnected through a knowledge graph. This would create a beautiful framework for organizing knowledge, allowing us to master subjects step by step. \n\nFrom the perspective of each company, investing in such an innovative system would undoubtedly be worthwhile. This vision of a connected knowledge landscape is indeed amazing. \n\n#AlexSmith #NinjaMaths #KB #KnowledgeGraphRAG #LLM",
-      "activity": {
-        "numLikes": 2,
-        "numComments": 0,
-        "numShares": 0,
-        "reactionTypeCounts": [
-          {
-            "type": "LIKE",
-            "count": 2
           }
         ]
       }
