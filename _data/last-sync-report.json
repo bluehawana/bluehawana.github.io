@@ -1,23 +1,23 @@
 {
-  "sync_timestamp": "2026-11-23T19:59:43.429Z",
+  "sync_timestamp": "2026-12-16T18:46:29.318Z",
   "profile_name": "Harvad Li",
   "new_posts_synced": 1,
   "images_downloaded": 0,
-  "total_posts_in_system": 243,
+  "total_posts_in_system": 244,
   "api_status": "working",
   "api_method": "linkedinscraper-rapidapi",
-  "next_sync_recommended": "2026-11-23T20:29:43.429Z",
+  "next_sync_recommended": "2026-12-16T19:16:29.318Z",
   "new_posts": [
     {
       "title": "https://lnkd.in/ernim_eX",
-      "link": "https://www.linkedin.com/posts/hzl_how-linkedin-runs-compute-self-managed-kubernetes-activity-7530184159210676224-n1U3?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABWNEOYBdb1mUVFywmMzK0UKcw_6cTpqScY",
+      "link": "https://www.linkedin.com/posts/harvad_how-linkedin-runs-compute-self-managed-kubernetes-activity-7530184159210676224-ITMR?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABWNEOYBdb1mUVFywmMzK0UKcw_6cTpqScY",
       "has_image": false,
       "engagement": {
         "likes": 0,
         "comments": 0,
         "shares": 0
       },
-      "sync_date": "2026-11-23T19:59:43.407Z"
+      "sync_date": "2026-12-16T18:46:29.293Z"
     }
   ]
 }
