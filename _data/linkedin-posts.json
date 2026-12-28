@@ -3,14 +3,14 @@
     "name": "Harvad Li",
     "linkedin_url": "https://www.linkedin.com/in/hzl/",
     "public_identifier": "hzl",
-    "last_sync": "2026-12-16T18:46:29.308Z"
+    "last_sync": "2026-12-28T18:48:55.494Z"
   },
   "extraction": {
-    "date": "2026-12-16T18:46:29.308Z",
+    "date": "2026-12-28T18:48:55.494Z",
     "method": "linkedinscraper-rapidapi",
-    "total_posts_found": 244,
+    "total_posts_found": 245,
     "new_posts_this_sync": 1,
-    "images_downloaded": 0
+    "images_downloaded": 1
   },
   "posts": [
     {
@@ -4648,6 +4648,25 @@
         "shares": 0
       },
       "posted_at": "2026-11-22T08:23:27.612Z"
+    },
+    {
+      "id": "linkedin-1798483735368-0",
+      "platform": "linkedin",
+      "author": "Harvad Li",
+      "author_profile": "https://www.linkedin.com/in/hzl",
+      "title": "No funding. No team. No fancy hardware. Not even a job anymore.\nBut today, my Co-Driver finally hit ...",
+      "content": "No funding. No team. No fancy hardware. Not even a job anymore.\nBut today, my Co-Driver finally hit the road. 🚀\nA 12-year-old OnePlus phone. Android 12. A 4G SIM card. My MacBook at home.\nThat's all it took to run my open-source, LLM-powered AI co-driver in my gasoline-powered Honda CR-V.\n\"Hello Co-Driver.\" \"Hello FleetManager.\" \"Hello ClaimBot.\"\nNavigation, calendar booking, Spotify, customized AI agents, and RAG. All working with surprisingly low latency.\nI started in April.\nJust me, my MacBook, Claude Code, and countless evenings and weekends.\nNo sponsorship. No one backing me. Not everyone understood or believed in it.\nBut I kept building.\nToday, the first real-world test gave me plenty of bugs, valuable data, and proof that the idea works.\nYou can take away the job, but you cannot take away the courage to make something happen.\nAI will reshape the automotive industry, whether we are ready or not.\n\nI believed it could happen. Today, I made it happen.\n\n#CoDriver #LLM #RAG #OpenSourceAI #AutomotiveAI #Innovation",
+      "link": "https://www.linkedin.com/posts/harvad_codriver-llm-rag-activity-7543327180353585153-DXqk?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABWNEOYBdb1mUVFywmMzK0UKcw_6cTpqScY",
+      "image": "https://media.licdn.com/dms/image/v2/D4D22AQGlYoZQScukyg/feedshare-shrink_160/B4DaK9IGIZHcAc-/0/1798469346722?e=1799884800&v=beta&t=ZB0sZhaw4tvjivKJwOhrGYfwVZ02XpLaMLR1biVJn4I",
+      "local_image": "/images/linkedin/linkedin-1798483735368-0-c7f1b621b96748c540b01dc77ded9927.jpg",
+      "extracted_at": "2026-12-28T18:48:55.367Z",
+      "source": "linkedinscraper-rapidapi",
+      "engagement": {
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      "posted_at": "2026-12-28T14:49:08.038Z"
     }
   ]
 }

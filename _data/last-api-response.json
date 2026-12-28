@@ -1,6 +1,39 @@
 {
   "data": [
     {
+      "createdAt": "2026-12-28T14:49:08.038Z",
+      "activityId": "urn:li:activity:7543327180353585153",
+      "shareUrn": "urn:li:share:7543327177375825921",
+      "shareUrl": "https://www.linkedin.com/posts/harvad_codriver-llm-rag-activity-7543327180353585153-DXqk?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABWNEOYBdb1mUVFywmMzK0UKcw_6cTpqScY",
+      "content": {
+        "images": [
+          {
+            "urn": "urn:li:digitalmediaAsset:D4D22AQGlYoZQScukyg",
+            "accessibilityText": "View image",
+            "url": "https://media.licdn.com/dms/image/v2/D4D22AQGlYoZQScukyg/feedshare-shrink_160/B4DaK9IGIZHcAc-/0/1798469346722?e=1799884800&v=beta&t=ZB0sZhaw4tvjivKJwOhrGYfwVZ02XpLaMLR1biVJn4I"
+          }
+        ]
+      },
+      "actor": {
+        "actorId": "urn:li:member:164777712",
+        "actorUrn": "urn:li:fsd_profile:ACoAAAnSTvABXgay-z5smZQ1OOq0MblgiB2GRLI",
+        "name": "Harvad Li",
+        "description": "AI Platform · Full-Stack · Forward Deployed Engineer | AI agents at Volvo Group: Co-Driver voice agent, RAG support bot, AI code review | .NET · Python · Kubernetes · Azure · Android Automotive"
+      },
+      "commentary": "No funding. No team. No fancy hardware. Not even a job anymore.\nBut today, my Co-Driver finally hit the road. 🚀\nA 12-year-old OnePlus phone. Android 12. A 4G SIM card. My MacBook at home.\nThat's all it took to run my open-source, LLM-powered AI co-driver in my gasoline-powered Honda CR-V.\n\"Hello Co-Driver.\" \"Hello FleetManager.\" \"Hello ClaimBot.\"\nNavigation, calendar booking, Spotify, customized AI agents, and RAG. All working with surprisingly low latency.\nI started in April.\nJust me, my MacBook, Claude Code, and countless evenings and weekends.\nNo sponsorship. No one backing me. Not everyone understood or believed in it.\nBut I kept building.\nToday, the first real-world test gave me plenty of bugs, valuable data, and proof that the idea works.\nYou can take away the job, but you cannot take away the courage to make something happen.\nAI will reshape the automotive industry, whether we are ready or not.\n\nI believed it could happen. Today, I made it happen.\n\n#CoDriver #LLM #RAG #OpenSourceAI #AutomotiveAI #Innovation",
+      "activity": {
+        "numLikes": 2,
+        "numComments": 0,
+        "numShares": 0,
+        "reactionTypeCounts": [
+          {
+            "type": "LIKE",
+            "count": 2
+          }
+        ]
+      }
+    },
+    {
       "createdAt": "2026-11-22T08:23:27.612Z",
       "activityId": "urn:li:activity:7530184159210676224",
       "shareUrn": "urn:li:share:7530184158518657024",
@@ -195,7 +228,7 @@
           "title": "Thomas Wolf (@Thom_Wolf) on X",
           "subtitle": "x.com",
           "url": "https://x.com/thom_wolf/status/2092923071829049592?s=12&t=mk5m41Ua9Xufxc5A8Ia-eA",
-          "image_url": "https://media.licdn.com/dms/image/sync/v2/D5627AQEpekpo3-T-Bw/articleshare-shrink_480/B56aGARa73IsAM-/0/1793153414657?e=1798844400&v=beta&t=2JyUMIPnmauHyTwzL-IaxNRrOlea7xqQ3O81mj8Oex4"
+          "image_url": "https://media.licdn.com/dms/image/sync/v2/D5627AQEpekpo3-T-Bw/articleshare-shrink_480/B56aGARa73IsAM-/0/1793153414657?e=1799089200&v=beta&t=ltvLkG5hodOaBTk7XHXmWKnNfU7dTx0MHubN6o6Dmgk"
         }
       },
       "actor": {
@@ -469,43 +502,6 @@
           },
           {
             "type": "EMPATHY",
-            "count": 1
-          }
-        ]
-      }
-    },
-    {
-      "createdAt": "2026-07-13T21:28:47.808Z",
-      "activityId": "urn:li:activity:7482546597378080768",
-      "shareUrn": "urn:li:share:7482546595754999808",
-      "shareUrl": "https://www.linkedin.com/posts/harvad_llm-applesilicon-opensource-activity-7482546597378080768-Zbl3?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAABWNEOYBdb1mUVFywmMzK0UKcw_6cTpqScY",
-      "content": {
-        "images": [
-          {
-            "urn": "urn:li:digitalmediaAsset:D4D22AQG941xdOiaPBQ",
-            "accessibilityText": "text",
-            "url": "https://media.licdn.com/dms/image/v2/D4D22AQG941xdOiaPBQ/feedshare-shrink_160/B4DZ9dYemCH0Ak-/0/1783978126203?e=1799884800&v=beta&t=JJCBPhEEbdnZtTRK3WDmAhgxMRg56PfMFQewUnhQkL8"
-          }
-        ]
-      },
-      "actor": {
-        "actorId": "urn:li:member:164777712",
-        "actorUrn": "urn:li:fsd_profile:ACoAAAnSTvABXgay-z5smZQ1OOq0MblgiB2GRLI",
-        "name": "Harvad Li",
-        "description": "AI Platform · Full-Stack · Forward Deployed Engineer | AI agents at Volvo Group: Co-Driver voice agent, RAG support bot, AI code review | .NET · Python · Kubernetes · Azure · Android Automotive"
-      },
-      "commentary": "I just ran a 744-billion-parameter model on my MacBook. It technically worked. That's the whole point — and the whole problem. 🐦\n\nToday I tried colibrì by JustVugg — an open-source engine that does something that shouldn't be possible: running GLM-5.2 (744B MoE) on consumer hardware by streaming expert weights straight from the nvme. The whole engine is ~2,400 lines of dependency-free C, written and tested by one person on a 12-core laptop with 25 GB of RAM. Massive respect. 👏\n\n🔗 Project: https://lnkd.in/dP4yXdqg\n\nThe setup on my M5 Max (128GB):\n- ~370 GB int4 model on disk, only ~10 GB resident in RAM\n- 21,504 experts stream from SSD on demand, with an LRU cache that learns your usage and literally gets faster the more you use it\n- Great Apple Silicon support: Metal backend with zero-copy unified memory, hand-written NEON kernels, speculative decoding\n\nAnd it answered. Correctly. A frontier-class 744B model, on a laptop.\n\nNow the reality check: my first \"hello\" took 75+ seconds. Cold decode reads ~11 GB from disk per token; even fully warmed up, this machine tops out around ~2 tokens/sec. So no — this isn't a daily-work tool. It's a beautiful proof of physics. For real work on a Mac, a 4-bit ~100B model that fits entirely in RAM is 20–30× faster.\n\nSmall contribution back: every macOS user hits a \"Too many open files\" crash on first launch (the engine opens 144+ model shards; macOS defaults to 256 file descriptors). We fixed it and sent a PR upstream: https://lnkd.in/dqP7BeuV\n\nWant to try it yourself? You need ~400 GB of free NVMe/SSD space and patience:\n- ⚙️ Engine: https://lnkd.in/dP4yXdqg (cd c && ./setup.sh, on a Mac add make glm METAL=1)\n- 🤗 Model (pre-converted int4, ~370 GB — use this one, it has the int8 MTP heads speculative decoding needs): https://lnkd.in/dzhi9dhv\n\nScreenshot: A 744B model saying hello on my MacBook. Worth the 75-second wait, even if it crashed on the second prompt. Theoretical working state, but not quite practical yet. Can't wait for a project that makes running GLM 5.2 truly viable on a MacBook Pro M5 Max! 😄\n\n#LLM #AppleSilicon #OpenSource #GLM #LocalAI #MachineLearning",
-      "activity": {
-        "numLikes": 3,
-        "numComments": 1,
-        "numShares": 0,
-        "reactionTypeCounts": [
-          {
-            "type": "LIKE",
-            "count": 2
-          },
-          {
-            "type": "PRAISE",
             "count": 1
           }
         ]
